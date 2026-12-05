@@ -1,47 +1,117 @@
 {
   "version": "2.0",
-  "dataset_id": "on008349",
-  "source": "openneuro",
-  "source_id": "ds008349",
+  "pipeline_stage": "enriched",
   "title": "A comprehensive physiological dataset of pain and aversive modalities for pain biomarkers research",
+  "license": "CC0",
+  "dataset_type": "raw",
   "authors": {
     "Champagne, A": {},
     "Coll, MP": {},
     "Coll LAB": {}
   },
-  "license": "CC0",
-  "dataset_type": "raw",
   "related_identifiers": [
     {
       "identifier": "10.18112/openneuro.ds008349.v2.0.1",
       "identifier_type": "DOI",
-      "relation_type": "IsIdenticalTo"
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/on008349",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/on008349",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
     }
-  ],
-  "pipeline_stage": "seeded",
-  "bids_version": "1.9.0",
-  "recording_modality": [
-    "eeg"
-  ],
-  "datatypes": [
-    "eeg"
   ],
   "funding_references": [
     {
-      "funder_name": "MPC - FRQ-S -309041"
-    },
-    {
       "funder_name": "MPC - RBIQ"
-    },
-    {
-      "funder_name": "MPC - FRQ-NT - 377430 (https://doi.org/10.69777/377430)"
     },
     {
       "funder_name": "MPC - CRSNG - ALLRP 608225 - 25"
     },
     {
       "funder_name": "AC - CPS"
+    },
+    {
+      "funder_name": "Fonds de Recherche du Québec - Santé",
+      "award_number": "309041"
+    },
+    {
+      "funder_name": "Fonds de Recherche du Québec - Nature et technologies",
+      "award_number": "377430"
+    },
+    {
+      "funder_name": "Fonds de Recherche du Québec - Nature et technologies",
+      "award_number": "332150"
+    },
+    {
+      "funder_name": "Fonds de Recherche du Québec - Nature et technologies",
+      "award_number": "345974"
+    },
+    {
+      "funder_name": "Réseau de bio-imagerie du Québec"
+    },
+    {
+      "funder_name": "Natural Sciences and Engineering Research Council of Canada",
+      "award_number": "ALLRP 608225-25"
+    },
+    {
+      "funder_name": "Canadian Pain Society"
+    },
+    {
+      "funder_name": "Canadian Institutes of Health Research"
     }
   ],
-  "acknowledgements": "A.C. and this work were supported by graduate scholarships from the *Fonds de Recherche Québec - Nature et technologies* (332150; https://doi.org/10.69777/332150) (345974; https://doi.org/10.69777/345974), the *Natural Sciences and Engineering Research Council of Canada*, and the *Canadian Institutes of Health Research*."
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "36 B (1 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".gz",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk",
+    ".yml"
+  ],
+  "description": "This dataset contains EEG recordings from 125 pain-free adults, with galvanic skin response and electrocardiogram data in a subset of 76 participants. Recordings cover two resting-state conditions and four experimental conditions: thermal pain, chemical pain, aversive auditory stimulation, and aversive taste stimulation. Behavioural, sociodemographic, and psychological measures are provided in participants.tsv to support pain biomarker research.",
+  "methods_description": "Participants underwent two resting-state and four experimental conditions (thermal pain, chemical pain, aversive auditory stimulation, aversive taste stimulation) while EEG was recorded. Galvanic skin response and electrocardiogram were also recorded in a subset of 76 participants.",
+  "keywords": [
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    },
+    {
+      "term": "Pain",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D010146"
+    },
+    {
+      "term": "Electrocardiography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004562"
+    },
+    {
+      "term": "Galvanic Skin Response",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D005712"
+    },
+    {
+      "term": "pain biomarkers"
+    },
+    {
+      "term": "aversive stimulation"
+    }
+  ],
+  "source_hash": "e220af36a4f6f7ae7beb6bd1daac69df3f2927f6967c462f61496fe8bb5243b7"
 }
