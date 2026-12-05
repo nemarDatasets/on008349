@@ -2,6 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "A comprehensive physiological dataset of pain and aversive modalities for pain biomarkers research",
+  "description": "This dataset contains EEG recordings from 125 pain-free adults, with galvanic skin response and electrocardiogram data in a subset of 76 participants. Recordings cover two resting-state conditions and four experimental conditions: thermal pain, chemical pain, aversive auditory stimulation, and aversive taste stimulation. Behavioural, sociodemographic, and psychological measures are provided to support research on pain biomarkers.",
+  "methods_description": "Participants completed two resting-state and four experimental conditions (thermal pain, chemical pain, aversive auditory stimulation, aversive taste stimulation) while EEG was recorded. Galvanic skin response and electrocardiogram were recorded in a subset of 76 participants.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -9,6 +11,56 @@
     "Coll, MP": {},
     "Coll LAB": {}
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    },
+    {
+      "term": "Pain",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D010146"
+    },
+    {
+      "term": "Galvanic Skin Response",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D005712"
+    },
+    {
+      "term": "Electrocardiography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004562"
+    },
+    {
+      "term": "Taste",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D013650"
+    },
+    {
+      "term": "Acoustic Stimulation",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000161"
+    },
+    {
+      "term": "pain biomarkers"
+    },
+    {
+      "term": "aversive stimulation"
+    },
+    {
+      "term": "thermal pain"
+    },
+    {
+      "term": "chemical pain"
+    },
+    {
+      "term": "resting state"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.18112/openneuro.ds008349.v2.0.1",
@@ -41,8 +93,18 @@
       "award_number": "309041"
     },
     {
+      "funder_name": "Réseau de bio-imagerie du Québec"
+    },
+    {
       "funder_name": "Fonds de Recherche du Québec - Nature et technologies",
       "award_number": "377430"
+    },
+    {
+      "funder_name": "Natural Sciences and Engineering Research Council of Canada",
+      "award_number": "ALLRP 608225-25"
+    },
+    {
+      "funder_name": "Canadian Pain Society"
     },
     {
       "funder_name": "Fonds de Recherche du Québec - Nature et technologies",
@@ -53,25 +115,15 @@
       "award_number": "345974"
     },
     {
-      "funder_name": "Réseau de bio-imagerie du Québec"
-    },
-    {
-      "funder_name": "Natural Sciences and Engineering Research Council of Canada",
-      "award_number": "ALLRP 608225-25"
-    },
-    {
-      "funder_name": "Canadian Pain Society"
-    },
-    {
       "funder_name": "Canadian Institutes of Health Research"
     }
   ],
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
-    "36 B (1 files)"
+    "114 GB (3991 files)"
   ],
   "formats": [
     ".eeg",
@@ -82,36 +134,6 @@
     ".vhdr",
     ".vmrk",
     ".yml"
-  ],
-  "description": "This dataset contains EEG recordings from 125 pain-free adults, with galvanic skin response and electrocardiogram data in a subset of 76 participants. Recordings cover two resting-state conditions and four experimental conditions: thermal pain, chemical pain, aversive auditory stimulation, and aversive taste stimulation. Behavioural, sociodemographic, and psychological measures are provided in participants.tsv to support pain biomarker research.",
-  "methods_description": "Participants underwent two resting-state and four experimental conditions (thermal pain, chemical pain, aversive auditory stimulation, aversive taste stimulation) while EEG was recorded. Galvanic skin response and electrocardiogram were also recorded in a subset of 76 participants.",
-  "keywords": [
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
-    },
-    {
-      "term": "Pain",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D010146"
-    },
-    {
-      "term": "Electrocardiography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004562"
-    },
-    {
-      "term": "Galvanic Skin Response",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D005712"
-    },
-    {
-      "term": "pain biomarkers"
-    },
-    {
-      "term": "aversive stimulation"
-    }
   ],
   "source_hash": "e220af36a4f6f7ae7beb6bd1daac69df3f2927f6967c462f61496fe8bb5243b7"
 }
