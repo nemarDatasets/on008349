@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.on008349-blue)](https://doi.org/10.82901/nemar.on008349)
+
 # A comprehensive physiological dataset of pain and aversive modalities for pain biomarkers research 
 
 This dataset contains EEG recordings from 125 pain-free adults, as well as galvanic skin response and electrocardiogram data in a subset of 76 participants, from two resting-state and four experimental conditions (thermal and chemical pain; aversive auditory and taste stimulations). Behavioural, sociodemographic, and psychological data are also available in the participants.tsv file. 
