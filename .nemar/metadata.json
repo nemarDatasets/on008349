@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "A comprehensive physiological dataset of pain and aversive modalities for pain biomarkers research",
-  "description": "This dataset contains EEG recordings from 125 pain-free adults, with galvanic skin response and electrocardiogram data in a subset of 76 participants. Recordings cover two resting-state conditions and four experimental conditions: thermal pain, chemical pain, aversive auditory stimulation, and aversive taste stimulation. Behavioural, sociodemographic, and psychological measures are provided to support research on pain biomarkers.",
-  "methods_description": "Participants completed two resting-state and four experimental conditions (thermal pain, chemical pain, aversive auditory stimulation, aversive taste stimulation) while EEG was recorded. Galvanic skin response and electrocardiogram were recorded in a subset of 76 participants.",
+  "description": "This dataset provides EEG recordings from 125 pain-free adults, along with galvanic skin response and electrocardiogram data from a subset of 76 participants. Data were acquired during two resting-state conditions and four experimental conditions: thermal pain, chemical pain, aversive auditory stimulation, and aversive taste stimulation. Behavioural, sociodemographic, and psychological measures are included to support research on physiological pain biomarkers.",
+  "methods_description": "Participants completed two resting-state recordings and four experimental conditions (thermal pain, chemical pain, aversive auditory stimulation, aversive taste stimulation) while EEG was recorded. Galvanic skin response and electrocardiogram were additionally recorded in a subset of 76 participants.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -14,11 +14,6 @@
   "keywords": [
     {
       "term": "EEG"
-    },
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     },
     {
       "term": "Pain",
@@ -36,29 +31,10 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D004562"
     },
     {
-      "term": "Taste",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D013650"
-    },
-    {
-      "term": "Acoustic Stimulation",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D000161"
-    },
-    {
       "term": "pain biomarkers"
     },
     {
       "term": "aversive stimulation"
-    },
-    {
-      "term": "thermal pain"
-    },
-    {
-      "term": "chemical pain"
-    },
-    {
-      "term": "resting state"
     }
   ],
   "related_identifiers": [
@@ -83,9 +59,6 @@
       "funder_name": "MPC - RBIQ"
     },
     {
-      "funder_name": "MPC - CRSNG - ALLRP 608225 - 25"
-    },
-    {
       "funder_name": "AC - CPS"
     },
     {
@@ -101,7 +74,7 @@
     },
     {
       "funder_name": "Natural Sciences and Engineering Research Council of Canada",
-      "award_number": "ALLRP 608225-25"
+      "award_number": "ALLRP 608225 - 25"
     },
     {
       "funder_name": "Canadian Pain Society"
@@ -135,5 +108,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "e220af36a4f6f7ae7beb6bd1daac69df3f2927f6967c462f61496fe8bb5243b7"
+  "source_hash": "cdcad84660f9b3e88980e436269946016503c4e4699cc3a90262897e717b672d"
 }
